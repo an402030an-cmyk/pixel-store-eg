@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نموذج شهادة الضمان</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+  <main class="form-main">
+    <div class="form-card">
+      <img src="/static/images/pixel_logo.png" class="form-logo" alt="Pixel">
+      <h1>إصدار شهادة الضمان</h1>
+      <form action="/generate" method="post">
+        <label>اسم صاحب الفاتورة</label><input name="owner" required>
+        <label>الموديل</label><input name="model" required>
+        <label>تاريخ الشراء</label><input name="purchase" type="date" required>
+        <label>الرقم التسلسلي</label><input name="serial" required>
+        <div class="actions"><button type="submit" class="btn primary">إنشاء الشهادة</button></div>
+      </form>
+    </div>
+  </main>
+</body></html>
